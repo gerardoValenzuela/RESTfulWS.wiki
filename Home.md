@@ -1,6 +1,4 @@
-Welcome to the RESTfulWS wiki!
-
-# RESTfulWS
+# Bienvenido a RESTfulWS wiki
 
 -Repositorio git para el curso de Programación Avanzada en Java de la Universidad TecMilenio
 
